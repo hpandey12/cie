@@ -1,0 +1,6 @@
+[submodule "impact_localisation"]
+	path = impact_localisation
+	url = https://github.com/hpandey12/impact_localisation.git
+[submodule "gait_analysis"]
+	path = gait_analysis
+	url = https://github.com/hpandey12/gait_analysis.git
